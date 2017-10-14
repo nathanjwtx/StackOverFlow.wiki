@@ -1,0 +1,1 @@
+At the moment the title and postbody can be directly changed from body of main code so updating the constructor to set those when creating the post may might be an option. That being said, forums generally allow users to edit their posts.
